@@ -16,8 +16,6 @@ Tradução **não oficial**, feita por fã, da série **Dadish** (Thomas Young /
 | **Dadish Collection** | GameMaker | Reaproveita os textos do 1, 2 e 3 (inclui a tela de escolha do jogo) |
 | **Dadish 3D** | Unity | Diálogos, menus, mundos, créditos, menu de pausa e placas do tutorial |
 
-**Dunkadillo** já tem português do Brasil oficial: não precisa de tradução.
-
 ## Como instalar
 
 Requisitos: **Windows**, **Python 3.10+** ([python.org](https://www.python.org/downloads/), marque *Add python.exe to PATH*). Na primeira vez o instalador oferece instalar as bibliotecas necessárias (numpy, pillow, fonttools e, para o Dadish 3D, UnityPy).
